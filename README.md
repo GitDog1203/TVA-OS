@@ -114,3 +114,31 @@ I used these tools as a way to learn new things and understand how different par
 This is still a work in progress! More features, improvements, and updates are planned.
 
 Thanks for checking it out!
+
+---
+
+## Part 2 — v0.2.0
+
+Part 2 brings more features, graphics, and pages to my TVA-inspired TemPad OS!
+
+### What's New
+- Added a Timeline page
+- Added a Variant Selection menu
+- Added a Miss Minutes page
+- Added text typing and deleting on the Miss Minutes page
+- Added lots of new graphics and UI improvements
+- Added placeholder responses for Miss Minutes
+
+The individual Variant pages are still in development.
+
+### Video Showcase
+
+[![TemPad Part 2](https://img.youtube.com/vi/yNupO5nA2SY/0.jpg)](https://youtu.be/yNupO5nA2SY)
+
+[Watch Part 2 on YouTube](https://youtu.be/yNupO5nA2SY)
+
+### AI Disclosure
+No AI tools were used for the Part 2 code or graphics. ChatGPT was used to help write the README and project documentation.
+
+### Release
+[View TVA-OS v0.2.0](https://github.com/GitDog1203/TVA-OS/releases/tag/v0.2.0)
